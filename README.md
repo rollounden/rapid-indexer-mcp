@@ -1,4 +1,6 @@
 # rapid-indexer-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rollounden-rapid-indexer-mcp-1a03b5c3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rollounden-rapid-indexer-mcp-1a03b5c3)
+
 
 [Model Context Protocol](https://modelcontextprotocol.io) server for [Rapid Indexer](https://rapid-indexer.com). It lets Claude, Cursor, ChatGPT, Claude Code and any other MCP host submit URLs to Googlebot, check whether pages are indexed, read task results and launch traffic / CTR campaigns using your Rapid Indexer API key.
 
